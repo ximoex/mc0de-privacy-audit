@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-privacy-audit",
+  "version": "1.0.0",
+  "description": "Review static privacy indicators on one final HTML page.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-privacy-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-privacy-audit/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-privacy-audit.cjs",
+  "bin": {
+    "mc0de-privacy-audit": "./mc0de-privacy-audit.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-privacy-audit.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "privacy-audit",
+    "privacy",
+    "audit"
+  ]
+}
